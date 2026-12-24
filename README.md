@@ -1,3 +1,20 @@
+<table>
+<tr>
+<td align="center" bgcolor="#fff4d6">
+
+### ⚠️ Модуль рабочий, но есть решение надёжнее
+
+**BXADMIN-S работоспособен — его можно ставить и использовать.**
+Но для боевых проектов рекомендую перейти на более надёжное решение — **DevOps-S**.
+
+<a href="https://bazarow.ru/tools/devops-s/"><img src="https://img.shields.io/badge/%E2%9E%A1%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B9%D1%82%D0%B8%20%D0%BD%D0%B0%20DevOps--S-d32f2f?style=for-the-badge&labelColor=2b2b2b" alt="Перейти на DevOps-S"></a>
+
+[**bazarow.ru/tools/devops-s**](https://bazarow.ru/tools/devops-s/)
+
+</td>
+</tr>
+</table>
+
 <!-- markdownlint-disable MD033 -->
 <table>
 <tr>
